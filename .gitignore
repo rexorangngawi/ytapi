@@ -1,0 +1,11 @@
+node_modules
+.env
+*.log
+npm-debug.log
+.DS_Store
+package-lock.json
+bin
+.npm-cache
+.tmp
+.cloudflared
+cf.txt

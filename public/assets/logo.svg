@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="simple-ytapi">
+  <rect width="64" height="64" fill="#0c0c0d"/>
+  <rect width="12" height="64" fill="#ff3d12"/>
+  <path d="M24 15 51 32 24 49Z" fill="#d4ff3f"/>
+  <rect x="24" y="53" width="27" height="3" fill="#f1eee4"/>
+</svg>
